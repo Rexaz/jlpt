@@ -2,7 +2,7 @@
 
 [กลับหน้าเริ่มต้น](README.md)
 
-JLPT N2 Hub ซิงก์ความคืบหน้า (ติ๊กงาน สถานะหนังสือ บันทึกการเรียน วันสอบ) ผ่าน Supabase ฟรี ถ้าไม่ตั้งค่า เว็บยังใช้ได้ตามปกติและเก็บข้อมูลในเบราว์เซอร์เครื่องนั้นอย่างเดียว
+แอป N2 Dojo (ราก `/jlpt/`) และ N2 Hub (`/jlpt/hub/`) ใช้บัญชี Supabase เดียวกัน เข้าสู่ระบบที่ใดที่หนึ่งแล้วอีกที่เข้าให้เอง Dojo เก็บความคืบหน้าในตาราง `dojo_state` (สร้างแล้วด้วย `supabase/dojo_state.sql` ใน repo ซอร์ส Dojo) ส่วนเอกสารด้านล่างเน้น Hub: JLPT N2 Hub ซิงก์ความคืบหน้า (ติ๊กงาน สถานะหนังสือ บันทึกการเรียน วันสอบ) ผ่าน Supabase ฟรี ถ้าไม่ตั้งค่า เว็บยังใช้ได้ตามปกติและเก็บข้อมูลในเบราว์เซอร์เครื่องนั้นอย่างเดียว
 
 ## ขั้นตอน (ทำครั้งเดียว ประมาณ 10 นาที)
 
@@ -11,7 +11,7 @@ JLPT N2 Hub ซิงก์ความคืบหน้า (ติ๊กงา
 3. เปิด **Authentication → URL Configuration**
    - Site URL: `https://rexaz.github.io/jlpt/`
    - Redirect URLs: เพิ่ม `https://rexaz.github.io/jlpt/`
-4. เปิด **Project Settings → API** คัดลอก **Project URL** และ **anon public key** ไปใส่ใน [`assets/config.js`](https://github.com/Rexaz/jlpt/blob/main/assets/config.js) แล้ว commit และ push
+4. เปิด **Project Settings → API** คัดลอก **Project URL** และ **anon public key** ไปใส่ใน [`hub/assets/config.js`](https://github.com/Rexaz/jlpt/blob/main/hub/assets/config.js) แล้ว commit และ push
    - anon key เปิดเผยได้ เพราะ RLS กันไว้ที่ฐานข้อมูล
    - **ห้ามใส่ `service_role` key** ในไฟล์นี้หรือส่งให้ใคร เพราะข้าม RLS ได้ทั้งหมด
 5. เปิดเว็บ กด "ซิงก์ข้ามเครื่อง" ใส่อีเมล กดลิงก์ที่ได้รับ ครั้งแรกจะอัปโหลดข้อมูลในเครื่องนี้ขึ้นไป

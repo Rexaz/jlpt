@@ -15,6 +15,7 @@ const el = (tag, props = {}, ...children) => {
   return node;
 };
 
+let cloud = null; // ตั้งค่าใน startCloud (ด้านล่าง)
 // ---------- สถานะส่วนตัว ----------
 const defaults = () => ({ examDate: DEFAULT_EXAM, ticks: {}, books: {}, log: {}, stamps: {} });
 function load() {
@@ -41,7 +42,7 @@ function adopt(next) {
 const texts = new Map();
 async function getDoc(name) {
   if (texts.has(name)) return texts.get(name);
-  const promise = fetch(name, { cache: "no-cache" }).then((r) => (r.ok ? r.text() : "")).catch(() => "");
+  const promise = fetch(`../${name}`, { cache: "no-cache" }).then((r) => (r.ok ? r.text() : "")).catch(() => "");
   texts.set(name, promise);
   return promise;
 }
@@ -224,6 +225,9 @@ const views = {
 // ---------- ตัวสลับหน้า ----------
 let token = 0;
 async function render() {
+  document.body.classList.toggle("gated", authState !== "in" && authState !== "guest" && authState !== "none");
+  if (authState === "loading") { $("#view").replaceChildren(el("p", { className: "muted" }, "กำลังตรวจสอบการเข้าสู่ระบบ…")); return; }
+  if (authState === "out") { $("#view").replaceChildren(loginPage()); return; }
   const hash = location.hash.includes("access_token=") ? "" : location.hash;
   const [route = "home", arg] = decodeURIComponent(hash.slice(1)).split("/");
   const tab = views[route] ? route : "home";
@@ -252,45 +256,92 @@ $("#import").addEventListener("change", async (e) => {
 
 if (window.marked) marked.setOptions({ gfm: true, breaks: false });
 
-// ---------- ซิงก์ข้ามเครื่อง (Supabase) ----------
-let cloud = null;
+// ---------- เข้าสู่ระบบและซิงก์ข้ามเครื่อง (Supabase) ----------
+// authState: none = ไม่ได้ตั้งค่า Supabase (ใช้ในเครื่อง) | loading | out = แสดงหน้าล็อกอิน | in | guest = ข้ามการล็อกอิน
+const GUEST_KEY = "jlpt-hub-guest";
+let authState = "none";
 const syncBox = $("#sync");
+
+function thaiAuthError(error) {
+  const text = error?.message || String(error);
+  if (/invalid login credentials/i.test(text)) return "อีเมลหรือรหัสผ่านไม่ถูกต้อง ถ้ายังไม่เคยตั้งรหัสผ่าน ให้กด \"ส่งลิงก์ทางอีเมลแทน\" แล้วตั้งรหัสผ่านหลังเข้าสู่ระบบ";
+  if (/email not confirmed/i.test(text)) return "ยังไม่ได้ยืนยันอีเมล เปิดอีเมลแล้วกดลิงก์ยืนยัน";
+  if (/rate limit|too many/i.test(text)) return "ส่งบ่อยเกินไป รอสักครู่แล้วลองใหม่";
+  if (/failed to fetch|network/i.test(text)) return "เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ ตรวจอินเทอร์เน็ตแล้วลองใหม่";
+  return text;
+}
+
+function loginPage() {
+  const msg = el("p", { className: "small", role: "status" });
+  const email = el("input", { type: "email", required: true, autocomplete: "username", placeholder: "อีเมล" });
+  const password = el("input", { type: "password", autocomplete: "current-password", placeholder: "รหัสผ่าน" });
+  try { email.value = localStorage.getItem(EMAIL_KEY) || ""; } catch { /* ไม่มีที่เก็บ */ }
+  const remember = () => { try { localStorage.setItem(EMAIL_KEY, email.value.trim()); } catch { /* ไม่มีที่เก็บ */ } };
+  const form = el("form", { className: "login-form", onsubmit: async (event) => {
+    event.preventDefault();
+    msg.textContent = "กำลังเข้าสู่ระบบ…";
+    try { await cloud.signInPassword(email.value.trim(), password.value); remember(); password.value = ""; msg.textContent = ""; }
+    catch (error) { msg.textContent = thaiAuthError(error); }
+  } },
+    el("label", {}, "อีเมล", email), el("label", {}, "รหัสผ่าน", password),
+    el("button", { type: "submit", className: "primary" }, "เข้าสู่ระบบ"), msg,
+    el("div", { className: "row" },
+      el("button", { type: "button", onclick: async () => {
+        if (!email.value.trim() || !email.checkValidity()) { msg.textContent = "กรอกอีเมลก่อน"; return; }
+        msg.textContent = "กำลังส่งลิงก์…";
+        try { await cloud.signIn(email.value.trim(), location.origin + location.pathname); remember(); msg.textContent = "ส่งลิงก์แล้ว เปิดอีเมลแล้วกดลิงก์ ถ้าไม่เห็นดูในจดหมายขยะ"; }
+        catch (error) { msg.textContent = thaiAuthError(error); }
+      } }, "ส่งลิงก์ทางอีเมลแทน"),
+      el("button", { type: "button", onclick: () => { try { localStorage.setItem(GUEST_KEY, "1"); } catch { /* ไม่มีที่เก็บ */ } authState = "guest"; renderSync({ kind: "signedout" }); render(); } }, "ใช้โดยไม่ซิงก์")));
+  return el("section", { className: "card login-page" },
+    el("div", { className: "brand" }, el("span", { className: "logo", lang: "ja" }, "学"), el("div", {}, el("strong", {}, "JLPT N2 Hub"), el("small", {}, "เข้าสู่ระบบเพื่อซิงก์ข้ามเครื่อง"))),
+    form,
+    el("p", { className: "muted small" }, "ยังไม่มีรหัสผ่าน? ใช้ \"ส่งลิงก์ทางอีเมลแทน\" ครั้งแรก แล้วกด \"ตั้งรหัสผ่าน\" ท้ายหน้า"));
+}
+
 function renderSync(status) {
   if (!syncBox) return;
   const time = (d) => d.toLocaleTimeString("th-TH", { hour: "2-digit", minute: "2-digit" });
   if (status.kind === "signedout") {
-    syncBox.replaceChildren(el("button", { type: "button", onclick: () => {
-      try { $("#email").value ||= localStorage.getItem(EMAIL_KEY) || ""; } catch { /* ไม่มีที่เก็บ */ }
-      $("#login").showModal();
-    } }, "ซิงก์ข้ามเครื่อง"));
+    syncBox.replaceChildren(el("button", { type: "button", onclick: () => { try { localStorage.removeItem(GUEST_KEY); } catch { /* ไม่มีที่เก็บ */ } authState = "out"; render(); window.scrollTo(0, 0); } }, "เข้าสู่ระบบ"));
     return;
   }
-  const text = status.kind === "syncing" ? "กำลังซิงก์…" : status.kind === "ok" ? `ซิงก์แล้ว ${time(status.at)}` : `ซิงก์ไม่สำเร็จ: ${status.message}`;
+  const text = status.kind === "syncing" ? "กำลังซิงก์…" : status.kind === "ok" ? `ซิงก์แล้ว ${time(status.at)}` : `ซิงก์ไม่สำเร็จ: ${thaiAuthError({ message: status.message })}`;
   syncBox.replaceChildren(el("span", { role: "status" }, `${text} · ${status.email || ""} `),
     el("button", { type: "button", onclick: () => cloud.syncNow() }, "ซิงก์ตอนนี้"), " ",
+    el("button", { type: "button", onclick: () => { $("#pwMsg").textContent = ""; $("#pwDialog").showModal(); } }, "ตั้งรหัสผ่าน"), " ",
     el("button", { type: "button", onclick: () => cloud.signOut() }, "ออกจากระบบ"));
 }
+
 function startCloud() {
   const cfg = window.HUB_CONFIG || {};
   if (!cfg.supabaseUrl || !cfg.supabaseAnonKey || !window.supabase) return;
+  let guest = false;
+  try { guest = localStorage.getItem(GUEST_KEY) === "1"; } catch { /* ไม่มีที่เก็บ */ }
   const client = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
   cloud = HubCloud.createCloud({ client, handlers: { getState: () => state, setState: adopt, onStatus: renderSync } });
-  renderSync({ kind: "signedout" });
-  client.auth.getSession().then(({ data }) => cloud.setSession(data.session));
-  client.auth.onAuthStateChange((_event, session) => cloud.setSession(session));
+  authState = "loading";
+  const applySession = (session) => {
+    const before = authState;
+    authState = session ? "in" : (guest || authState === "guest" ? "guest" : "out");
+    cloud.setSession(session);
+    if (authState !== before || !session) { if (!session) renderSync({ kind: "signedout" }); render(); }
+  };
+  client.auth.getSession().then(({ data }) => applySession(data.session));
+  client.auth.onAuthStateChange((_event, session) => applySession(session));
   let last = 0;
   const refresh = () => { if (document.visibilityState === "visible" && Date.now() - last > 15_000) { last = Date.now(); cloud.syncNow(); } };
   document.addEventListener("visibilitychange", refresh);
   window.addEventListener("focus", refresh);
-  $("#loginForm").addEventListener("submit", async (event) => {
+  $("#pwForm").addEventListener("submit", async (event) => {
     event.preventDefault();
-    const msg = $("#loginMsg"), email = $("#email").value.trim();
-    msg.textContent = "กำลังส่งลิงก์…";
-    try { await cloud.signIn(email, location.origin + location.pathname); msg.textContent = "ส่งลิงก์แล้ว เปิดอีเมลนี้บนเครื่องที่ต้องการแล้วกดลิงก์";
-      try { localStorage.setItem(EMAIL_KEY, email); } catch { /* ไม่มีที่เก็บ */ } }
-    catch (error) { msg.textContent = `ส่งไม่สำเร็จ: ${error.message}`; }
+    const msg = $("#pwMsg");
+    if ($("#pw1").value !== $("#pw2").value) { msg.textContent = "รหัสผ่านสองช่องไม่ตรงกัน"; return; }
+    msg.textContent = "กำลังบันทึก…";
+    try { await cloud.updatePassword($("#pw1").value); $("#pw1").value = $("#pw2").value = ""; msg.textContent = "ตั้งรหัสผ่านแล้ว"; setTimeout(() => $("#pwDialog").close(), 1200); }
+    catch (error) { msg.textContent = thaiAuthError(error); }
   });
-  $("#loginClose").addEventListener("click", () => $("#login").close());
+  $("#pwClose").addEventListener("click", () => $("#pwDialog").close());
 }
 startCloud();
 render();

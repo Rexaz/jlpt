@@ -11,7 +11,7 @@
 <body>
 <header class="top">
   <div class="brand"><span class="logo" lang="ja">学</span><div><strong>JLPT N2 Hub</strong><small>ศูนย์จัดการเตรียมสอบ</small></div></div>
-  <a class="dojo" href="https://n2-dojo-th.mr-rexaz.chatgpt.site/" target="_blank" rel="noopener">เปิด N2 Dojo ↗</a>
+  <a class="dojo" href="../">เปิด N2 Dojo</a>
 </header>
 <nav class="tabs" aria-label="เมนูหลัก">
   <a href="#home" data-tab="home">ภาพรวม</a>
@@ -25,13 +25,14 @@
   <span>ความคืบหน้าส่วนตัวเก็บในเบราว์เซอร์นี้ <span id="sync"></span></span>
   <span><button type="button" id="export">สำรองข้อมูล</button> <label class="filebtn">นำเข้า<input type="file" id="import" accept="application/json"></label></span>
 </footer>
-<dialog id="login">
-  <form id="loginForm">
-    <h2>เข้าสู่ระบบเพื่อซิงก์ข้ามเครื่อง</h2>
-    <p class="muted small">กรอกอีเมล ระบบจะส่งลิงก์เข้าสู่ระบบให้ ไม่ต้องตั้งรหัสผ่าน</p>
-    <input type="email" id="email" required autocomplete="email" placeholder="you@example.com">
-    <p id="loginMsg" class="small" role="status"></p>
-    <div class="row"><button type="submit" class="primary">ส่งลิงก์</button> <button type="button" id="loginClose">ปิด</button></div>
+<dialog id="pwDialog">
+  <form id="pwForm">
+    <h2>ตั้งรหัสผ่าน</h2>
+    <p class="muted small">ใช้เข้าสู่ระบบด้วยอีเมลและรหัสผ่านในครั้งต่อไป อย่างน้อย 8 ตัวอักษร</p>
+    <input type="password" id="pw1" required minlength="8" autocomplete="new-password" placeholder="รหัสผ่านใหม่">
+    <input type="password" id="pw2" required minlength="8" autocomplete="new-password" placeholder="ยืนยันรหัสผ่าน">
+    <p id="pwMsg" class="small" role="status"></p>
+    <div class="row"><button type="submit" class="primary">บันทึก</button> <button type="button" id="pwClose">ปิด</button></div>
   </form>
 </dialog>
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>

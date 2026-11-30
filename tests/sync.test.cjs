@@ -1,7 +1,7 @@
 const assert = require("node:assert/strict");
 const test = require("node:test");
-const core = require("../assets/sync-core.js");
-const { createCloud } = require("../assets/sync.js");
+const core = require("../hub/assets/sync-core.js");
+const { createCloud } = require("../hub/assets/sync.js");
 
 const fresh = () => ({ examDate: "2026-12-06", ticks: {}, books: {}, log: {}, stamps: {} });
 

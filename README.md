@@ -3,7 +3,7 @@
 หน้าเริ่มต้นสำหรับอ่านหนังสือ เตรียมสอบ N2 และทำงานต่อกับแอป N2 Dojo  
 อัปเดต 29 พฤศจิกายน 2026 (เวลาญี่ปุ่น)
 
-[เปิดเว็บเรียน N2 Dojo](https://n2-dojo-th.mr-rexaz.chatgpt.site/) · [เปิด JLPT N2 Hub (เว็บจัดการ)](https://rexaz.github.io/jlpt/)
+[เปิด N2 Dojo (แอปเรียน)](https://rexaz.github.io/jlpt/) · [เปิด N2 Hub (เอกสารและงาน)](https://rexaz.github.io/jlpt/hub/) · [เว็บเดิมบน Sites](https://n2-dojo-th.mr-rexaz.chatgpt.site/)
 
 เผยแพร่ล่าสุด Sites เวอร์ชัน **12** วันที่ **30 พฤศจิกายน 2026 เวลา 16:32 น.** (เวลาญี่ปุ่น) จากคอมมิต `8054889`
 
@@ -19,11 +19,19 @@
 
 สื่อ JLPT ไฟล์ Markdown และไฟล์ชั่วคราวจากงาน JLPT ให้เก็บใต้ `/Users/rexaz/Rexaz Drive/Projects/JLPT` ใช้โฟลเดอร์ย่อย `Media/` และ `Temp/` เมื่อต้องสร้างไฟล์ประเภทนั้น ซอร์สของ N2 Dojo อยู่ใน Git checkout ที่ระบุในหน้าสถานะ
 
-## เว็บจัดการ JLPT N2 Hub
+## เว็บบน GitHub Pages
 
-เว็บอยู่ที่ https://rexaz.github.io/jlpt/ (GitHub Pages ฟรี จาก repo [Rexaz/jlpt](https://github.com/Rexaz/jlpt) สาขา `main`) อ่านไฟล์ `.md` ในโฟลเดอร์นี้โดยตรง ส่วนความคืบหน้าส่วนตัวเก็บในเบราว์เซอร์ของแต่ละเครื่อง สำรองและนำเข้าได้จากท้ายหน้า
+repo [Rexaz/jlpt](https://github.com/Rexaz/jlpt) สาขา `main` เผยแพร่ที่ https://rexaz.github.io/jlpt/ (GitHub Pages ฟรี)
 
-อัปเดตเว็บ: แก้ไฟล์ `.md` แล้วรัน `git add -A && git commit -m "..." && git push` เว็บใหม่ขึ้นภายในประมาณ 1 นาที PDF หนังสือและโฟลเดอร์ `N2/`, `Kanji/`, `Temp/` ถูกกันไว้ใน `.gitignore` ไม่ขึ้น GitHub ห้ามเอาออกจาก `.gitignore`
+- **ราก `/jlpt/` คือแอป N2 Dojo** (ไฟล์นิ่งที่สร้างจากซอร์สใน `/Users/rexaz/Documents/ChatGPT/Rexaz/jlpt-n2-dojo`) ล็อกอินด้วยอีเมลและรหัสผ่านของ Supabase ความคืบหน้าเก็บในตาราง `dojo_state` ซิงก์ทุกเครื่อง หรือเลือกใช้โดยไม่ล็อกอินก็ได้ (เก็บในเบราว์เซอร์)
+- **`/jlpt/hub/` คือ N2 Hub** อ่านไฟล์ `.md` ในโฟลเดอร์นี้ ติดตามงาน หนังสือ บันทึกการเรียน ใช้บัญชี Supabase เดียวกัน (ตาราง `hub_state`)
+- ไฟล์ของ Dojo ที่รากเป็นผลจาก build ห้ามแก้มือ: `index.html`, `assets/`, `data/`, `images/`, `audio/`, `fonts/`, `icons/`, `manifest.webmanifest` ฯลฯ
+
+อัปเดตแอป Dojo: ในโฟลเดอร์ซอร์สรัน `npm run build:pages` (สร้างและคัดลอกมาที่นี่) แล้วในโฟลเดอร์นี้รัน `git add -A && git commit -m "..." && git push` เว็บใหม่ขึ้นภายในประมาณ 1 นาที
+
+อัปเดต Hub: แก้ไฟล์ `.md` (หรือโค้ดใน `hub/`) แล้ว commit และ push เหมือนกัน
+
+PDF หนังสือและโฟลเดอร์ `N2/`, `Kanji/`, `Temp/` ถูกกันไว้ใน `.gitignore` ไม่ขึ้น GitHub ห้ามเอาออกจาก `.gitignore`
 
 ## คัดลอกไปเปิดแชตใหม่
 

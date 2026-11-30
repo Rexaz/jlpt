@@ -69,9 +69,17 @@
       const { error } = await client.auth.signInWithOtp({ email, options: { emailRedirectTo: redirectTo } });
       if (error) throw error;
     }
+    async function signInPassword(email, password) {
+      const { error } = await client.auth.signInWithPassword({ email, password });
+      if (error) throw error;
+    }
+    async function updatePassword(password) {
+      const { error } = await client.auth.updateUser({ password });
+      if (error) throw error;
+    }
     async function signOut() { await client.auth.signOut(); }
 
-    return { syncNow, schedulePush, setSession, signIn, signOut, get status() { return status; } };
+    return { syncNow, schedulePush, setSession, signIn, signInPassword, updatePassword, signOut, get status() { return status; } };
   }
 
   const api = { createCloud };
