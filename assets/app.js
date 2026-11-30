@@ -2,6 +2,7 @@
 "use strict";
 
 const STORE = "jlpt-hub-v1";
+const EMAIL_KEY = "jlpt-hub-email"; // จำอีเมลล็อกอินไว้ในเบราว์เซอร์นี้เท่านั้น ไม่ใส่ในโค้ดสาธารณะ
 const DEFAULT_EXAM = "2026-12-06"; // คาดการณ์ ให้ยืนยันจากบัตรเข้าสอบ
 const DOCS = [
   ["README.md", "หน้าเริ่มต้น"], ["NEXT.md", "งานที่ต้องทำ"], ["N2-DOJO.md", "สถานะ N2 Dojo"], ["CHANGELOG.md", "Changelog"],
@@ -258,7 +259,10 @@ function renderSync(status) {
   if (!syncBox) return;
   const time = (d) => d.toLocaleTimeString("th-TH", { hour: "2-digit", minute: "2-digit" });
   if (status.kind === "signedout") {
-    syncBox.replaceChildren(el("button", { type: "button", onclick: () => $("#login").showModal() }, "ซิงก์ข้ามเครื่อง"));
+    syncBox.replaceChildren(el("button", { type: "button", onclick: () => {
+      try { $("#email").value ||= localStorage.getItem(EMAIL_KEY) || ""; } catch { /* ไม่มีที่เก็บ */ }
+      $("#login").showModal();
+    } }, "ซิงก์ข้ามเครื่อง"));
     return;
   }
   const text = status.kind === "syncing" ? "กำลังซิงก์…" : status.kind === "ok" ? `ซิงก์แล้ว ${time(status.at)}` : `ซิงก์ไม่สำเร็จ: ${status.message}`;
@@ -282,7 +286,8 @@ function startCloud() {
     event.preventDefault();
     const msg = $("#loginMsg"), email = $("#email").value.trim();
     msg.textContent = "กำลังส่งลิงก์…";
-    try { await cloud.signIn(email, location.origin + location.pathname); msg.textContent = "ส่งลิงก์แล้ว เปิดอีเมลนี้บนเครื่องที่ต้องการแล้วกดลิงก์"; }
+    try { await cloud.signIn(email, location.origin + location.pathname); msg.textContent = "ส่งลิงก์แล้ว เปิดอีเมลนี้บนเครื่องที่ต้องการแล้วกดลิงก์";
+      try { localStorage.setItem(EMAIL_KEY, email); } catch { /* ไม่มีที่เก็บ */ } }
     catch (error) { msg.textContent = `ส่งไม่สำเร็จ: ${error.message}`; }
   });
   $("#loginClose").addEventListener("click", () => $("#login").close());
