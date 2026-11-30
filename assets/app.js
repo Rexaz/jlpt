@@ -5,7 +5,7 @@ const STORE = "jlpt-hub-v1";
 const DEFAULT_EXAM = "2026-12-06"; // คาดการณ์ ให้ยืนยันจากบัตรเข้าสอบ
 const DOCS = [
   ["README.md", "หน้าเริ่มต้น"], ["NEXT.md", "งานที่ต้องทำ"], ["N2-DOJO.md", "สถานะ N2 Dojo"], ["CHANGELOG.md", "Changelog"],
-  ["IMPROVEMENT-PLAN.md", "แผนปรับปรุง"], ["GRAMMAR-INDEX.md", "สารบัญไวยากรณ์"], ["GRAMMAR-VS-APP.md", "เทียบหนังสือกับแอป"], ["BOOKS.md", "รายการหนังสือ"],
+  ["SUPABASE-SETUP.md", "ตั้งค่าซิงก์"], ["IMPROVEMENT-PLAN.md", "แผนปรับปรุง"], ["GRAMMAR-INDEX.md", "สารบัญไวยากรณ์"], ["GRAMMAR-VS-APP.md", "เทียบหนังสือกับแอป"], ["BOOKS.md", "รายการหนังสือ"],
 ];
 const $ = (selector, root = document) => root.querySelector(selector);
 const el = (tag, props = {}, ...children) => {
@@ -15,12 +15,26 @@ const el = (tag, props = {}, ...children) => {
 };
 
 // ---------- สถานะส่วนตัว ----------
+const defaults = () => ({ examDate: DEFAULT_EXAM, ticks: {}, books: {}, log: {}, stamps: {} });
 function load() {
-  try { return { examDate: DEFAULT_EXAM, ticks: {}, books: {}, log: {}, ...JSON.parse(localStorage.getItem(STORE) || "{}") }; }
-  catch { return { examDate: DEFAULT_EXAM, ticks: {}, books: {}, log: {} }; }
+  try { return { ...defaults(), ...JSON.parse(localStorage.getItem(STORE) || "{}") }; }
+  catch { return defaults(); }
 }
 let state = load();
-function save() { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch { /* เบราว์เซอร์ปิดการเก็บข้อมูล */ } }
+let snapshot = HubSync.snapshot(state);
+function persist() { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch { /* เบราว์เซอร์ปิดการเก็บข้อมูล */ } }
+function save() {
+  snapshot = HubSync.stampChanges(state, snapshot, Date.now()); // ประทับเวลารายการที่แก้ ไว้ใช้รวมข้อมูลหลายเครื่อง
+  persist();
+  cloud?.schedulePush();
+}
+// ข้อมูลที่รวมมาจากเซิร์ฟเวอร์: แทนที่ state โดยไม่นับเป็นการแก้ไขใหม่
+function adopt(next) {
+  state = { ...defaults(), ...next };
+  snapshot = HubSync.snapshot(state);
+  persist();
+  render();
+}
 
 // ---------- โหลดและแปลงไฟล์ md ----------
 const texts = new Map();
@@ -138,18 +152,19 @@ const views = {
       const list = group.items.length > 12 ? group.items : group.items;
       root.append(el("h2", { className: "section group" }, `${group.title} · ${list.length} ไฟล์`),
         el("div", { className: "grid" }, list.map((name) => {
-          const book = state.books[name] ||= { status: "todo", progress: 0, note: "" };
+          const book = state.books[name] ?? { status: "todo", progress: 0, note: "" };
+          const commit = () => { state.books[name] = book; save(); }; // เก็บเมื่อแก้จริงเท่านั้น ไม่งั้นค่าเริ่มต้นจะถูกประทับเวลาแล้วไปทับของจริงบนเครื่องอื่น
           const bar = el("i", { style: `width:${book.progress}%` });
           const pill = el("span", { className: `pill${book.status === "done" ? " ok" : ""}` }, statuses.find(([k]) => k === book.status)[1]);
           const range = el("input", { type: "range", min: 0, max: 100, step: 5, value: book.progress, "aria-label": `ความคืบหน้า ${name}`, oninput: (e) => {
             book.progress = +e.target.value; if (book.progress === 100) book.status = "done"; else if (book.progress > 0 && book.status === "todo") book.status = "doing";
             bar.style.width = `${book.progress}%`; pct.textContent = `${book.progress}%`; select.value = book.status;
-            pill.textContent = statuses.find(([k]) => k === book.status)[1]; pill.classList.toggle("ok", book.status === "done"); save();
+            pill.textContent = statuses.find(([k]) => k === book.status)[1]; pill.classList.toggle("ok", book.status === "done"); commit();
           } });
           const pct = el("span", { className: "small muted" }, `${book.progress}%`);
-          const select = el("select", { "aria-label": "สถานะ", onchange: (e) => { book.status = e.target.value; if (book.status === "done") { book.progress = 100; range.value = 100; bar.style.width = "100%"; pct.textContent = "100%"; } pill.textContent = statuses.find(([k]) => k === book.status)[1]; pill.classList.toggle("ok", book.status === "done"); save(); } },
+          const select = el("select", { "aria-label": "สถานะ", onchange: (e) => { book.status = e.target.value; if (book.status === "done") { book.progress = 100; range.value = 100; bar.style.width = "100%"; pct.textContent = "100%"; } pill.textContent = statuses.find(([k]) => k === book.status)[1]; pill.classList.toggle("ok", book.status === "done"); commit(); } },
             statuses.map(([value, label]) => el("option", { value, selected: value === book.status }, label)));
-          const note = el("textarea", { placeholder: "โน้ต เช่น อ่านถึงหน้าไหน", value: book.note, "aria-label": `โน้ต ${name}`, oninput: (e) => { book.note = e.target.value; save(); } });
+          const note = el("textarea", { placeholder: "โน้ต เช่น อ่านถึงหน้าไหน", value: book.note, "aria-label": `โน้ต ${name}`, oninput: (e) => { book.note = e.target.value; commit(); } });
           return el("section", { className: "card book" }, el("div", { className: "name" }, name),
             el("div", { className: "row between" }, pill, pct), el("div", { className: "bar" }, bar), range,
             el("div", { className: "row" }, select), note);
@@ -160,7 +175,7 @@ const views = {
 
   async log() {
     const day = today();
-    const entry = state.log[day] ||= { min: 0, note: "" };
+    const entry = state.log[day] ?? { min: 0, note: "" };
     const min = el("input", { type: "number", min: 0, max: 1440, step: 5, value: entry.min, "aria-label": "นาทีที่เรียนวันนี้" });
     const note = el("textarea", { placeholder: "วันนี้เรียนอะไร", value: entry.note });
     const history = el("div");
@@ -171,7 +186,7 @@ const views = {
     const streak = () => { let s = 0; for (let i = 0; ; i++) { const d = new Date(); d.setDate(d.getDate() - i); const v = state.log[d.toLocaleDateString("sv-SE")]; if (v?.min > 0) s++; else if (i > 0) break; else if (i === 0) continue; } return s; };
     const streakNode = el("p", { className: "muted" }, `เรียนต่อเนื่อง ${streak()} วัน`);
     const saveBtn = el("button", { type: "button", className: "primary", onclick: () => {
-      entry.min = Math.max(0, Math.min(1440, +min.value || 0)); entry.note = note.value.trim(); save(); drawHistory(); streakNode.textContent = `เรียนต่อเนื่อง ${streak()} วัน`; saveBtn.textContent = "บันทึกแล้ว ✓"; setTimeout(() => (saveBtn.textContent = "บันทึกวันนี้"), 1500);
+      entry.min = Math.max(0, Math.min(1440, +min.value || 0)); entry.note = note.value.trim(); state.log[day] = entry; save(); drawHistory(); streakNode.textContent = `เรียนต่อเนื่อง ${streak()} วัน`; saveBtn.textContent = "บันทึกแล้ว ✓"; setTimeout(() => (saveBtn.textContent = "บันทึกวันนี้"), 1500);
     } }, "บันทึกวันนี้");
     drawHistory();
     return el("div", {}, el("section", { className: "card" }, el("h2", {}, `วันนี้ ${day}`), el("div", { className: "row" }, el("label", {}, "นาทีที่เรียน ", min)), note, el("div", { className: "row between" }, saveBtn, streakNode)),
@@ -208,7 +223,8 @@ const views = {
 // ---------- ตัวสลับหน้า ----------
 let token = 0;
 async function render() {
-  const [route = "home", arg] = decodeURIComponent(location.hash.slice(1)).split("/");
+  const hash = location.hash.includes("access_token=") ? "" : location.hash;
+  const [route = "home", arg] = decodeURIComponent(hash.slice(1)).split("/");
   const tab = views[route] ? route : "home";
   document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
   const mine = ++token;
@@ -227,9 +243,49 @@ $("#import").addEventListener("change", async (e) => {
   try {
     const data = JSON.parse(await file.text());
     if (typeof data !== "object" || data === null) throw new Error("bad");
-    state = { examDate: DEFAULT_EXAM, ticks: {}, books: {}, log: {}, ...data }; save(); render();
+    const incoming = { ...defaults(), ...data };
+    for (const id of HubSync.snapshot(incoming).keys()) incoming.stamps[id] = Math.max(incoming.stamps[id] || 0, Date.now());
+    state = incoming; snapshot = HubSync.snapshot(state); persist(); cloud?.schedulePush(); render();
   } catch { alert("ไฟล์สำรองไม่ถูกต้อง"); }
 });
 
 if (window.marked) marked.setOptions({ gfm: true, breaks: false });
+
+// ---------- ซิงก์ข้ามเครื่อง (Supabase) ----------
+let cloud = null;
+const syncBox = $("#sync");
+function renderSync(status) {
+  if (!syncBox) return;
+  const time = (d) => d.toLocaleTimeString("th-TH", { hour: "2-digit", minute: "2-digit" });
+  if (status.kind === "signedout") {
+    syncBox.replaceChildren(el("button", { type: "button", onclick: () => $("#login").showModal() }, "ซิงก์ข้ามเครื่อง"));
+    return;
+  }
+  const text = status.kind === "syncing" ? "กำลังซิงก์…" : status.kind === "ok" ? `ซิงก์แล้ว ${time(status.at)}` : `ซิงก์ไม่สำเร็จ: ${status.message}`;
+  syncBox.replaceChildren(el("span", { role: "status" }, `${text} · ${status.email || ""} `),
+    el("button", { type: "button", onclick: () => cloud.syncNow() }, "ซิงก์ตอนนี้"), " ",
+    el("button", { type: "button", onclick: () => cloud.signOut() }, "ออกจากระบบ"));
+}
+function startCloud() {
+  const cfg = window.HUB_CONFIG || {};
+  if (!cfg.supabaseUrl || !cfg.supabaseAnonKey || !window.supabase) return;
+  const client = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
+  cloud = HubCloud.createCloud({ client, handlers: { getState: () => state, setState: adopt, onStatus: renderSync } });
+  renderSync({ kind: "signedout" });
+  client.auth.getSession().then(({ data }) => cloud.setSession(data.session));
+  client.auth.onAuthStateChange((_event, session) => cloud.setSession(session));
+  let last = 0;
+  const refresh = () => { if (document.visibilityState === "visible" && Date.now() - last > 15_000) { last = Date.now(); cloud.syncNow(); } };
+  document.addEventListener("visibilitychange", refresh);
+  window.addEventListener("focus", refresh);
+  $("#loginForm").addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const msg = $("#loginMsg"), email = $("#email").value.trim();
+    msg.textContent = "กำลังส่งลิงก์…";
+    try { await cloud.signIn(email, location.origin + location.pathname); msg.textContent = "ส่งลิงก์แล้ว เปิดอีเมลนี้บนเครื่องที่ต้องการแล้วกดลิงก์"; }
+    catch (error) { msg.textContent = `ส่งไม่สำเร็จ: ${error.message}`; }
+  });
+  $("#loginClose").addEventListener("click", () => $("#login").close());
+}
+startCloud();
 render();
