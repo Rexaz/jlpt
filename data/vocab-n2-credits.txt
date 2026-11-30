@@ -1,0 +1,34 @@
+N2 Dojo — complete OpenJLPT N2 vocabulary deck
+
+Contains all 1778 entries in OpenJLPT's N2 vocabulary list.
+Snapshot 0d1d3410bec90bd4098a7c72de820543cb4f707c
+https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/data/json/vocab/n2.json
+https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/NOTICE.md
+
+Upstream sources
+OpenJLPT contributors; Jonathan Waller's JLPT Resources (level assignments).
+https://www.tanos.co.uk/jlpt/
+JMdict and KANJIDIC2 — Electronic Dictionary Research and Development Group.
+https://www.edrdg.org/jmdict/j_jmdict.html
+https://www.edrdg.org/edrdg/licence.html
+Example sentences — Tatoeba contributors, CC BY 2.0 FR.
+Each retained source example has a tatoebaId linking to its authors at
+https://tatoeba.org/sentences/show/<tatoebaId>
+https://creativecommons.org/licenses/by/2.0/fr/
+
+Adaptations by N2 Dojo include selection of one example per entry,
+Thai definitions and examples where available, and the display format.
+Additional Thai definitions and a 241-entry priority selection were authored
+by N2 Dojo. Selection reflects usefulness across reading contexts, not
+predicted exam frequency. All 241 priority entries now have Thai example
+translations by N2 Dojo. Entries marked exampleSource "N2 Dojo" have original
+Japanese examples, including six entries with no upstream example and seven
+replacement examples selected for clearer study contexts. Retained upstream
+Japanese examples keep their tatoebaId attribution. Other entries may still
+have English example translations. The priority quiz adapts these meanings
+and translated examples into multiple-choice questions.
+The adapted vocabulary dataset is distributed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The JLPT does not publish official lists for its current levels.
+Completeness here refers to the named OpenJLPT N2 dataset.

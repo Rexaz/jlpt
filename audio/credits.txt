@@ -1,0 +1,19 @@
+N2 Dojo — Japanese listening audio
+
+The listening recordings were synthesized from N2 Dojo's original
+exercise scripts using Open JTalk. Pauses and volume were adjusted.
+
+HTS Voice "Mei"
+Copyright © 2009–2013 Nagoya Institute of Technology, Department of Computer Science.
+Released by the MMDAgent Project Team.
+https://github.com/r9y9/pyopenjtalk/blob/master/pyopenjtalk/htsvoice/LICENSE_mei_normal.htsvoice
+
+HTS Voice "NIT ATR503 M001" (version 1.05)
+Copyright © 2003–2012 Nagoya Institute of Technology, Department of Computer Science.
+Copyright © 2003–2008 Tokyo Institute of Technology,
+Interdisciplinary Graduate School of Science and Engineering.
+Released by the HTS Working Group.
+https://open-jtalk.sourceforge.net/readme_hts_voice_nitech_jp_atr503_m001.php
+
+Both voice models are licensed under Creative Commons Attribution 3.0 Unported.
+https://creativecommons.org/licenses/by/3.0/

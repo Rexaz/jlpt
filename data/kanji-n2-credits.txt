@@ -1,0 +1,42 @@
+N2 Dojo — N2 kanji deck
+
+This dataset contains all 398 entries classified as N2 by OpenJLPT,
+including 31 supplementary characters. The current JLPT does not
+publish an official kanji list by level.
+
+Adapted from OpenJLPT (snapshot 0d1d3410bec90bd4098a7c72de820543cb4f707c)
+https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/data/json/kanji/n2.json
+https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/NOTICE.md
+
+Upstream sources
+Jonathan Waller's JLPT Resources (level assignments)
+https://www.tanos.co.uk/jlpt/
+KANJIDIC2 and JMdict, Electronic Dictionary Research and Development Group
+https://www.edrdg.org/wiki/KANJIDIC_Project.html
+https://www.edrdg.org/jmdict/j_jmdict.html
+
+N2 Dojo added Thai meanings, selected example words, and simplified
+the notation for Japanese readings. This adapted dataset is distributed
+under Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Picture cards (N2 Dojo)
+-----------------------
+The picture cards for 113 frequently used kanji are original to N2 Dojo.
+The illustrations were generated with GPT Image 2.6 for N2 Dojo.
+The parts, stories and look-alike notes were written for N2 Dojo.
+They are not part of OpenJLPT and are not covered by its license.
+
+Mnemonic notes (N2 Dojo)
+------------------------
+The parts, stories and look-alike notes for the other 285 kanji
+(public/data/kanji-n2-mnemonics.json) were written for N2 Dojo.
+They are memory aids, not etymology, and are not covered by the OpenJLPT license.
+
+Kanji details (kanji-n2-details.json)
+
+Readings, romaji, example words, example sentences, near-meaning kanji and
+lookalike kanji were written by N2 Dojo for this app. The example sentences are
+original, not copied from textbooks or tests. Readings were checked against the
+KANJIDIC-derived data above. Distributed under the same Creative Commons
+Attribution-ShareAlike 4.0 International license.

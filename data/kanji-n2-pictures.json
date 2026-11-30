@@ -1,0 +1,1344 @@
+[
+  {
+    "term": "線",
+    "rank": 1,
+    "vocabCount": 9,
+    "parts": [
+      { "char": "糸", "th": "ด้าย" },
+      { "char": "泉", "th": "น้ำพุ" }
+    ],
+    "story": "ด้ายไหลยาวไปกับน้ำพุ = เส้น",
+    "lookalike": null,
+    "image": "/images/kanji/7dda.webp"
+  },
+  {
+    "term": "角",
+    "rank": 2,
+    "vocabCount": 9,
+    "parts": [{ "char": "角", "th": "รูปหัววัวมีเขา" }],
+    "story": "หัววัวเขาแหลม = เขาสัตว์ / มุม",
+    "lookalike": null,
+    "image": "/images/kanji/89d2.webp"
+  },
+  {
+    "term": "接",
+    "rank": 3,
+    "vocabCount": 6,
+    "parts": [
+      { "char": "扌", "th": "มือ" },
+      { "char": "立", "th": "ยืน" },
+      { "char": "女", "th": "ผู้หญิง" }
+    ],
+    "story": "ยื่นมือต้อนรับหญิงที่ยืนอยู่ = สัมผัส / ต่อ",
+    "lookalike": null,
+    "image": "/images/kanji/63a5.webp"
+  },
+  {
+    "term": "改",
+    "rank": 4,
+    "vocabCount": 5,
+    "parts": [
+      { "char": "己", "th": "ตัวเอง" },
+      { "char": "攵", "th": "มือถือไม้ตี" }
+    ],
+    "story": "ถือไม้เคาะเตือนตัวเองให้ทำใหม่ = แก้ไข",
+    "lookalike": null,
+    "image": "/images/kanji/6539.webp"
+  },
+  {
+    "term": "算",
+    "rank": 5,
+    "vocabCount": 5,
+    "parts": [
+      { "char": "竹", "th": "ไม้ไผ่" },
+      { "char": "目", "th": "ตา" },
+      { "char": "廾", "th": "สองมือ" }
+    ],
+    "story": "สองมือดีดลูกคิดไม้ไผ่ ตาจ้องดู = คำนวณ",
+    "lookalike": null,
+    "image": "/images/kanji/7b97.webp"
+  },
+  {
+    "term": "片",
+    "rank": 6,
+    "vocabCount": 5,
+    "parts": [{ "char": "片", "th": "รูปครึ่งซีกของท่อนไม้ที่ผ่าออก" }],
+    "story": "ผ่าท่อนไม้ เหลือครึ่งซีกเดียว = ชิ้น / ข้างเดียว",
+    "lookalike": null,
+    "image": "/images/kanji/7247.webp"
+  },
+  {
+    "term": "溶",
+    "rank": 7,
+    "vocabCount": 5,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "容", "th": "ภาชนะบรรจุ" }
+    ],
+    "story": "เทน้ำลงภาชนะ น้ำตาลค่อยๆ หายไป = ละลาย",
+    "lookalike": { "char": "容", "th": "บรรจุ · รูปลักษณ์" },
+    "image": "/images/kanji/6eb6.webp"
+  },
+  {
+    "term": "蒸",
+    "rank": 8,
+    "vocabCount": 5,
+    "parts": [
+      { "char": "艹", "th": "ผัก / ต้นหญ้า" },
+      { "char": "丞", "th": "มือช่วยยกขึ้น" },
+      { "char": "灬", "th": "ไฟ" }
+    ],
+    "story": "ผักบนไฟ ไอน้ำลอยขึ้นไป = ไอน้ำ / นึ่ง",
+    "lookalike": null,
+    "image": "/images/kanji/84b8.webp"
+  },
+  {
+    "term": "詞",
+    "rank": 9,
+    "vocabCount": 5,
+    "parts": [
+      { "char": "言", "th": "คำพูด" },
+      { "char": "司", "th": "ผู้ควบคุม" }
+    ],
+    "story": "คำพูดที่ผู้ควบคุมเรียงไว้เป็นระเบียบ = คำ",
+    "lookalike": { "char": "飼", "th": "เลี้ยงสัตว์" },
+    "image": "/images/kanji/8a5e.webp"
+  },
+  {
+    "term": "造",
+    "rank": 10,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "辶", "th": "การเดินทาง / ถนน" },
+      { "char": "告", "th": "ประกาศ" }
+    ],
+    "story": "เดินไปประกาศสั่งงานจนสร้างเสร็จ = สร้าง",
+    "lookalike": null,
+    "image": "/images/kanji/9020.webp"
+  },
+  {
+    "term": "量",
+    "rank": 11,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "旦", "th": "รุ่งเช้า (ดวงอาทิตย์เหนือเส้นขอบฟ้า)" },
+      { "char": "里", "th": "หมู่บ้าน" }
+    ],
+    "story": "ตอนเช้าตวงข้าวแจกทั้งหมู่บ้าน = ปริมาณ",
+    "lookalike": { "char": "重", "th": "หนัก" },
+    "image": "/images/kanji/91cf.webp"
+  },
+  {
+    "term": "戸",
+    "rank": 12,
+    "vocabCount": 4,
+    "parts": [{ "char": "戸", "th": "รูปประตูบานเดียว" }],
+    "story": "ประตูบานเดียวหน้าบ้าน = ประตู / ครัวเรือน",
+    "lookalike": null,
+    "image": "/images/kanji/6238.webp"
+  },
+  {
+    "term": "編",
+    "rank": 13,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "糸", "th": "ด้าย" },
+      { "char": "戸", "th": "ประตู" },
+      { "char": "冊", "th": "แผ่นไม้ไผ่ร้อยเป็นเล่ม" }
+    ],
+    "story": "ร้อยแผ่นไม้ด้วยด้ายแขวนที่ประตู = เรียบเรียง / ถัก",
+    "lookalike": { "char": "偏", "th": "เอียง · ลำเอียง" },
+    "image": "/images/kanji/7de8.webp"
+  },
+  {
+    "term": "短",
+    "rank": 14,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "矢", "th": "ลูกธนู" },
+      { "char": "豆", "th": "ถั่ว" }
+    ],
+    "story": "ลูกธนูสั้นแค่ยาวเท่าฝักถั่ว = สั้น",
+    "lookalike": null,
+    "image": "/images/kanji/77ed.webp"
+  },
+  {
+    "term": "清",
+    "rank": 15,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "青", "th": "สีฟ้า / เขียว" }
+    ],
+    "story": "น้ำใสจนมองเห็นสีฟ้าของท้องฟ้า = สะอาด / ใส",
+    "lookalike": { "char": "晴", "th": "ท้องฟ้าแจ่มใส" },
+    "image": "/images/kanji/6e05.webp"
+  },
+  {
+    "term": "芸",
+    "rank": 16,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "艹", "th": "ต้นไม้ใบหญ้า" },
+      { "char": "云", "th": "เมฆ" }
+    ],
+    "story": "จัดสวนต้นไม้ให้งามดั่งก้อนเมฆ = ศิลปะ",
+    "lookalike": null,
+    "image": "/images/kanji/82b8.webp"
+  },
+  {
+    "term": "帯",
+    "rank": 17,
+    "vocabCount": 4,
+    "parts": [{ "char": "帯", "th": "รูปเข็มขัดคาดเอว มีผ้า巾ห้อยลงมา" }],
+    "story": "ผ้าคาดเอวมีพู่ห้อยลงมา = สายคาด / แถบ",
+    "lookalike": null,
+    "image": "/images/kanji/5e2f.webp"
+  },
+  {
+    "term": "測",
+    "rank": 18,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "則", "th": "กฎเกณฑ์" }
+    ],
+    "story": "ใช้ไม้บรรทัดตามกฎวัดระดับน้ำ = วัด",
+    "lookalike": { "char": "側", "th": "ด้านข้าง" },
+    "image": "/images/kanji/6e2c.webp"
+  },
+  {
+    "term": "混",
+    "rank": 19,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "日", "th": "ดวงอาทิตย์" },
+      { "char": "比", "th": "คนสองคนยืนเทียบกัน" }
+    ],
+    "story": "น้ำ แดด และคนเบียดกันจนปนเป = ผสม / ปะปน",
+    "lookalike": null,
+    "image": "/images/kanji/6df7.webp"
+  },
+  {
+    "term": "刺",
+    "rank": 20,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "朿", "th": "หนามแหลม" },
+      { "char": "刂", "th": "มีด" }
+    ],
+    "story": "หนามแหลมกับมีดทิ่มเข้าไป = แทง / หนาม",
+    "lookalike": null,
+    "image": "/images/kanji/523a.webp"
+  },
+  {
+    "term": "筆",
+    "rank": 21,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "竹", "th": "ไม้ไผ่" },
+      { "char": "聿", "th": "มือจับพู่กัน" }
+    ],
+    "story": "ด้ามไม้ไผ่ในมือที่ตั้งตรงเขียน = พู่กัน",
+    "lookalike": null,
+    "image": "/images/kanji/7b46.webp"
+  },
+  {
+    "term": "乾",
+    "rank": 22,
+    "vocabCount": 4,
+    "parts": [
+      { "char": "日", "th": "ดวงอาทิตย์" },
+      { "char": "十", "th": "ต้นหญ้า (บนและล่าง)" },
+      { "char": "乞", "th": "ไอน้ำระเหยขึ้นไป" }
+    ],
+    "story": "แดดส่องหญ้า ไอน้ำระเหยหายไป = แห้ง",
+    "lookalike": { "char": "幹", "th": "ลำต้น · หลัก" },
+    "image": "/images/kanji/4e7e.webp"
+  },
+  {
+    "term": "区",
+    "rank": 23,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "匸", "th": "กรอบที่เปิดด้านขวา" },
+      { "char": "㐅", "th": "เครื่องหมายกากบาท" }
+    ],
+    "story": "ล้อมกรอบที่ดินแล้วขีดกากบาทแบ่ง = เขต",
+    "lookalike": { "char": "医", "th": "การแพทย์" },
+    "image": "/images/kanji/533a.webp"
+  },
+  {
+    "term": "領",
+    "rank": 24,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "令", "th": "คำสั่ง" },
+      { "char": "頁", "th": "ศีรษะ" }
+    ],
+    "story": "หัวหน้าออกคำสั่งปกครองดินแดน = เขตปกครอง",
+    "lookalike": null,
+    "image": "/images/kanji/9818.webp"
+  },
+  {
+    "term": "各",
+    "rank": 25,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "夂", "th": "เท้าที่เดินมา" },
+      { "char": "口", "th": "ปาก / ประตูบ้าน" }
+    ],
+    "story": "เท้าเดินมาถึงประตูบ้านทีละหลัง = แต่ละ",
+    "lookalike": { "char": "名", "th": "ชื่อ" },
+    "image": "/images/kanji/5404.webp"
+  },
+  {
+    "term": "税",
+    "rank": 26,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "禾", "th": "ต้นข้าว" },
+      { "char": "八", "th": "แบ่งออก (เขียนเป็นสองขีดเล็กแบบ ソ)" },
+      { "char": "兄", "th": "พี่ชาย" }
+    ],
+    "story": "แบ่งข้าวส่วนหนึ่งให้พี่ชายผู้เก็บ = ภาษี",
+    "lookalike": { "char": "説", "th": "อธิบาย" },
+    "image": "/images/kanji/7a0e.webp"
+  },
+  {
+    "term": "防",
+    "rank": 27,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "阝", "th": "เนินดิน" },
+      { "char": "方", "th": "ทิศทาง" }
+    ],
+    "story": "สร้างเนินดินกั้นไว้ทุกทิศทาง = ป้องกัน",
+    "lookalike": null,
+    "image": "/images/kanji/9632.webp"
+  },
+  {
+    "term": "農",
+    "rank": 28,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "曲", "th": "โค้ง (แปลงนาคดเคี้ยว)" },
+      { "char": "辰", "th": "เปลือกหอยที่ใช้เป็นจอบ" }
+    ],
+    "story": "ใช้จอบเปลือกหอยไถแปลงนาคดเคี้ยว = การเกษตร",
+    "lookalike": { "char": "濃", "th": "เข้มข้น" },
+    "image": "/images/kanji/8fb2.webp"
+  },
+  {
+    "term": "準",
+    "rank": 29,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "隹", "th": "นก" },
+      { "char": "十", "th": "สิบ / เส้นตั้งฉาก" }
+    ],
+    "story": "นกเกาะเสาวัดระดับน้ำนิ่ง = เกณฑ์ / มาตรฐาน",
+    "lookalike": null,
+    "image": "/images/kanji/6e96.webp"
+  },
+  {
+    "term": "賞",
+    "rank": 30,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "尚", "th": "บ้านที่มีควันลอยขึ้น" },
+      { "char": "貝", "th": "เปลือกหอย / เงิน" }
+    ],
+    "story": "บ้านที่ทำความดีได้รับเงินเป็นของขวัญ = รางวัล",
+    "lookalike": { "char": "償", "th": "ชดใช้" },
+    "image": "/images/kanji/8cde.webp"
+  },
+  {
+    "term": "課",
+    "rank": 31,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "言", "th": "คำพูด" },
+      { "char": "果", "th": "ผลไม้ / ผลลัพธ์" }
+    ],
+    "story": "ครูพูดสั่งงานแล้วรอดูผลลัพธ์ = บทเรียน / ภาระ",
+    "lookalike": null,
+    "image": "/images/kanji/8ab2.webp"
+  },
+  {
+    "term": "極",
+    "rank": 32,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "木", "th": "ต้นไม้" },
+      { "char": "亟", "th": "คนยืดตัวจากพื้นถึงเพดาน" }
+    ],
+    "story": "ต้นไม้ยืดสุดตัวจากดินถึงฟ้า = ที่สุด / ขั้ว",
+    "lookalike": null,
+    "image": "/images/kanji/6975.webp"
+  },
+  {
+    "term": "針",
+    "rank": 33,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "金", "th": "โลหะ" },
+      { "char": "十", "th": "รูปกากบาท" }
+    ],
+    "story": "โลหะแท่งเล็กปลายแหลมปักผ้าเป็นกากบาท = เข็ม",
+    "lookalike": null,
+    "image": "/images/kanji/91dd.webp"
+  },
+  {
+    "term": "超",
+    "rank": 34,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "走", "th": "วิ่ง" },
+      { "char": "召", "th": "เรียก" }
+    ],
+    "story": "วิ่งตามเสียงเรียกจนแซงเลยไป = เกิน",
+    "lookalike": { "char": "越", "th": "ข้าม" },
+    "image": "/images/kanji/8d85.webp"
+  },
+  {
+    "term": "鉄",
+    "rank": 35,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "金", "th": "โลหะ" },
+      { "char": "失", "th": "สูญเสีย" }
+    ],
+    "story": "โลหะแข็งที่ไม่สูญเสียรูปง่าย = เหล็ก",
+    "lookalike": null,
+    "image": "/images/kanji/9244.webp"
+  },
+  {
+    "term": "児",
+    "rank": 36,
+    "vocabCount": 3,
+    "parts": [{ "char": "児", "th": "รูปเด็กหัวโตยืนบนขาสั้น" }],
+    "story": "เด็กหัวโตยืนบนขาเล็กๆ สองข้าง = เด็ก",
+    "lookalike": null,
+    "image": "/images/kanji/5150.webp"
+  },
+  {
+    "term": "圧",
+    "rank": 37,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "厂", "th": "หน้าผา" },
+      { "char": "土", "th": "ดิน" }
+    ],
+    "story": "หน้าผากดทับก้อนดินไว้ข้างใต้ = แรงกด",
+    "lookalike": null,
+    "image": "/images/kanji/5727.webp"
+  },
+  {
+    "term": "停",
+    "rank": 38,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "亻", "th": "คน" },
+      { "char": "亭", "th": "ศาลาพักริมทาง" }
+    ],
+    "story": "คนหยุดพักที่ศาลาริมทาง = หยุด / จอด",
+    "lookalike": null,
+    "image": "/images/kanji/505c.webp"
+  },
+  {
+    "term": "延",
+    "rank": 39,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "廴", "th": "ก้าวยาว" },
+      { "char": "止", "th": "เท้า" }
+    ],
+    "story": "ก้าวเท้ายาวออกไปเรื่อยๆ ไม่ถึงสักที = ยืดเวลา",
+    "lookalike": { "char": "廷", "th": "ราชสำนัก" },
+    "image": "/images/kanji/5ef6.webp"
+  },
+  {
+    "term": "順",
+    "rank": 40,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "川", "th": "แม่น้ำ" },
+      { "char": "頁", "th": "ศีรษะ" }
+    ],
+    "story": "หัวคนเรียงแถวตามสายน้ำไหล = ลำดับ",
+    "lookalike": null,
+    "image": "/images/kanji/9806.webp"
+  },
+  {
+    "term": "血",
+    "rank": 41,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "皿", "th": "จาน" },
+      { "char": "丿", "th": "หยดเลือด" }
+    ],
+    "story": "หยดเลือดหยดหนึ่งลงในจาน = เลือด",
+    "lookalike": { "char": "皿", "th": "จาน" },
+    "image": "/images/kanji/8840.webp"
+  },
+  {
+    "term": "温",
+    "rank": 42,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "日", "th": "ดวงอาทิตย์" },
+      { "char": "皿", "th": "จาน" }
+    ],
+    "story": "แดดส่องน้ำในจานจนอุ่นขึ้น = อุ่น",
+    "lookalike": { "char": "湿", "th": "ชื้น" },
+    "image": "/images/kanji/6e29.webp"
+  },
+  {
+    "term": "替",
+    "rank": 43,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "夫", "th": "ผู้ชาย (สองคน)" },
+      { "char": "日", "th": "วัน / ดวงอาทิตย์" }
+    ],
+    "story": "ชายสองคนผลัดเวรกันทุกวัน = เปลี่ยนแทน",
+    "lookalike": { "char": "賛", "th": "เห็นด้วย" },
+    "image": "/images/kanji/66ff.webp"
+  },
+  {
+    "term": "照",
+    "rank": 44,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "日", "th": "ดวงอาทิตย์" },
+      { "char": "召", "th": "เรียก" },
+      { "char": "灬", "th": "ไฟ" }
+    ],
+    "story": "แดดและเปลวไฟส่องแสงสว่างลงมา = ส่อง",
+    "lookalike": null,
+    "image": "/images/kanji/7167.webp"
+  },
+  {
+    "term": "詰",
+    "rank": 45,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "言", "th": "คำพูด" },
+      { "char": "吉", "th": "โชคดี" }
+    ],
+    "story": "ยัดคำอวยพรโชคดีใส่กล่องจนแน่น = อัดแน่น",
+    "lookalike": { "char": "結", "th": "ผูก" },
+    "image": "/images/kanji/8a70.webp"
+  },
+  {
+    "term": "皮",
+    "rank": 46,
+    "vocabCount": 3,
+    "parts": [{ "char": "皮", "th": "รูปมือลอกหนังสัตว์ออก" }],
+    "story": "มือลอกหนังออกจากตัวสัตว์ = ผิว / เปลือก / หนัง",
+    "lookalike": null,
+    "image": "/images/kanji/76ae.webp"
+  },
+  {
+    "term": "毛",
+    "rank": 47,
+    "vocabCount": 3,
+    "parts": [{ "char": "毛", "th": "รูปเส้นขนนก" }],
+    "story": "ขนนกหนึ่งเส้น มีขนแตกออกเป็นแฉก = ขน",
+    "lookalike": { "char": "手", "th": "มือ" },
+    "image": "/images/kanji/6bdb.webp"
+  },
+  {
+    "term": "幼",
+    "rank": 48,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "幺", "th": "ด้ายเส้นเล็ก" },
+      { "char": "力", "th": "แรง" }
+    ],
+    "story": "แรงยังน้อยนิดเหมือนด้ายเส้นเล็ก = เยาว์วัย",
+    "lookalike": { "char": "幻", "th": "ภาพลวงตา" },
+    "image": "/images/kanji/5e7c.webp"
+  },
+  {
+    "term": "湿",
+    "rank": 49,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "日", "th": "ดวงอาทิตย์ (ข้างล่างเป็นหญ้าเปียกเรียงบนพื้น)" }
+    ],
+    "story": "น้ำค้างเกาะหญ้าใต้แดดอ่อนยามเช้า = ชื้น",
+    "lookalike": { "char": "温", "th": "อุ่น" },
+    "image": "/images/kanji/6e7f.webp"
+  },
+  {
+    "term": "灯",
+    "rank": 50,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "火", "th": "ไฟ" },
+      { "char": "丁", "th": "ตะปู / เสาตั้งตรง" }
+    ],
+    "story": "ไฟจุดบนเสาที่ตั้งตรงเหมือนตะปู = แสงไฟ / ตะเกียง",
+    "lookalike": null,
+    "image": "/images/kanji/706f.webp"
+  },
+  {
+    "term": "憎",
+    "rank": 51,
+    "vocabCount": 3,
+    "parts": [
+      { "char": "忄", "th": "ใจ" },
+      { "char": "曽", "th": "เคย" }
+    ],
+    "story": "ใจที่ยังจำเรื่องเคยถูกทำร้าย = เกลียดชัง",
+    "lookalike": { "char": "増", "th": "เพิ่ม" },
+    "image": "/images/kanji/618e.webp"
+  },
+  {
+    "term": "団",
+    "rank": 52,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "囗", "th": "กรอบล้อม" },
+      { "char": "寸", "th": "มือ / นิ้ว" }
+    ],
+    "story": "มือหลายมือรวมกันอยู่ในวงล้อมเดียว = คณะ / กลุ่ม",
+    "lookalike": null,
+    "image": "/images/kanji/56e3.webp"
+  },
+  {
+    "term": "島",
+    "rank": 53,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "鳥", "th": "นก (ไม่มีสี่จุดที่หาง ภูเขาอยู่แทน)" },
+      { "char": "山", "th": "ภูเขา" }
+    ],
+    "story": "นกเกาะยอดภูเขากลางทะเล = เกาะ",
+    "lookalike": { "char": "鳥", "th": "นก" },
+    "image": "/images/kanji/5cf6.webp"
+  },
+  {
+    "term": "輸",
+    "rank": 54,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "車", "th": "รถ" },
+      { "char": "兪", "th": "เรือขุดจากซุง" }
+    ],
+    "story": "รถและเรือขนของไปมาทั้งบกและน้ำ = ขนส่ง",
+    "lookalike": { "char": "輪", "th": "ล้อ" },
+    "image": "/images/kanji/8f38.webp"
+  },
+  {
+    "term": "域",
+    "rank": 55,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "土", "th": "ดิน" },
+      { "char": "口", "th": "พื้นที่" },
+      { "char": "戈", "th": "หอก" }
+    ],
+    "story": "ทหารถือหอกเฝ้าพื้นที่บนผืนดิน = เขต",
+    "lookalike": null,
+    "image": "/images/kanji/57df.webp"
+  },
+  {
+    "term": "個",
+    "rank": 56,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "亻", "th": "คน" },
+      { "char": "固", "th": "แข็ง / มั่นคง" }
+    ],
+    "story": "คนแต่ละคนแข็งแกร่งเป็นตัวของตัวเอง = แต่ละชิ้น",
+    "lookalike": { "char": "固", "th": "แข็ง" },
+    "image": "/images/kanji/500b.webp"
+  },
+  {
+    "term": "省",
+    "rank": 57,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "少", "th": "น้อย" },
+      { "char": "目", "th": "ตา" }
+    ],
+    "story": "มองด้วยตาให้ดี ตัดส่วนเล็กน้อยออก = ละไว้ / ทบทวน",
+    "lookalike": null,
+    "image": "/images/kanji/7701.webp"
+  },
+  {
+    "term": "周",
+    "rank": 58,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "冂", "th": "กรอบล้อม" },
+      { "char": "土", "th": "ดิน" },
+      { "char": "口", "th": "ช่อง / พื้นที่" }
+    ],
+    "story": "รั้วล้อมรอบทั้งแปลงดินและบ่อน้ำ = รอบ",
+    "lookalike": { "char": "同", "th": "เหมือนกัน" },
+    "image": "/images/kanji/5468.webp"
+  },
+  {
+    "term": "材",
+    "rank": 59,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "木", "th": "ต้นไม้" },
+      { "char": "才", "th": "ความสามารถ" }
+    ],
+    "story": "ไม้ดีที่นำไปทำของได้สารพัด = วัสดุ / ไม้",
+    "lookalike": { "char": "財", "th": "ทรัพย์สิน" },
+    "image": "/images/kanji/6750.webp"
+  },
+  {
+    "term": "券",
+    "rank": 60,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "ソ", "th": "สองมือ (เขียนเป็นสองขีดเล็กข้างบน แบบตัว ソ)" },
+      { "char": "夫", "th": "คนกางแขนถือกระดาษ" },
+      { "char": "刀", "th": "มีด" }
+    ],
+    "story": "สองมือใช้มีดตัดกระดาษออกเป็นใบ = ตั๋ว / บัตร",
+    "lookalike": { "char": "巻", "th": "ม้วน · เล่ม" },
+    "image": "/images/kanji/5238.webp"
+  },
+  {
+    "term": "並",
+    "rank": 61,
+    "vocabCount": 2,
+    "parts": [{ "char": "並", "th": "รูปคนสองคนยืนเคียงกันบนพื้น" }],
+    "story": "คนสองคนยืนเคียงข้างกันบนพื้นเดียว = เรียงกัน",
+    "lookalike": null,
+    "image": "/images/kanji/4e26.webp"
+  },
+  {
+    "term": "採",
+    "rank": 62,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "扌", "th": "มือ" },
+      { "char": "爫", "th": "มือที่คว้าจากข้างบน" },
+      { "char": "木", "th": "ต้นไม้" }
+    ],
+    "story": "มือเอื้อมเด็ดผลไม้จากต้น = เก็บ / คัดเลือก",
+    "lookalike": { "char": "菜", "th": "ผัก" },
+    "image": "/images/kanji/63a1.webp"
+  },
+  {
+    "term": "講",
+    "rank": 63,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "言", "th": "คำพูด" },
+      { "char": "冓", "th": "โครงไม้ขัดกันเป็นระเบียบ" }
+    ],
+    "story": "พูดเรียบเรียงเป็นโครงสร้างที่ดี = บรรยาย",
+    "lookalike": { "char": "構", "th": "โครงสร้าง" },
+    "image": "/images/kanji/8b1b.webp"
+  },
+  {
+    "term": "林",
+    "rank": 64,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "木", "th": "ต้นไม้" },
+      { "char": "木", "th": "ต้นไม้อีกต้น" }
+    ],
+    "story": "ต้นไม้สองต้นขึ้นเคียงกันเป็นดง = ป่าละเมาะ",
+    "lookalike": null,
+    "image": "/images/kanji/6797.webp"
+  },
+  {
+    "term": "印",
+    "rank": 65,
+    "vocabCount": 2,
+    "parts": [{ "char": "印", "th": "รูปมือ (ซ้าย) กดลงบนคนที่คุกเข่า (ขวา)" }],
+    "story": "มือกดลงบนคนคุกเข่าเหมือนกดตราประทับ = เครื่องหมาย / ตรา",
+    "lookalike": null,
+    "image": "/images/kanji/5370.webp"
+  },
+  {
+    "term": "逆",
+    "rank": 66,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "辶", "th": "การเดินทาง" },
+      { "char": "屰", "th": "คนกลับหัว" }
+    ],
+    "story": "คนกลับหัวเดินสวนทางกับทุกคน = กลับด้าน",
+    "lookalike": null,
+    "image": "/images/kanji/9006.webp"
+  },
+  {
+    "term": "換",
+    "rank": 67,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "扌", "th": "มือ" },
+      { "char": "奐", "th": "ของสวยงามที่ยื่นให้กัน" }
+    ],
+    "story": "ยื่นมือส่งของสวยๆ ให้แลกกัน = แลก / เปลี่ยนแทน",
+    "lookalike": null,
+    "image": "/images/kanji/63db.webp"
+  },
+  {
+    "term": "油",
+    "rank": 68,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "氵", "th": "น้ำ / ของเหลว" },
+      { "char": "由", "th": "ที่มา" }
+    ],
+    "story": "ของเหลวที่บีบออกมาจากผลไม้ = น้ำมัน",
+    "lookalike": null,
+    "image": "/images/kanji/6cb9.webp"
+  },
+  {
+    "term": "暴",
+    "rank": 69,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "日", "th": "ดวงอาทิตย์" },
+      { "char": "共", "th": "ร่วมกัน" },
+      { "char": "氺", "th": "น้ำ" }
+    ],
+    "story": "ทุกคนตากของกลางแดดจนน้ำแห้ง = รุนแรง / เปิดโปง",
+    "lookalike": { "char": "爆", "th": "ระเบิด" },
+    "image": "/images/kanji/66b4.webp"
+  },
+  {
+    "term": "植",
+    "rank": 70,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "木", "th": "ต้นไม้" },
+      { "char": "直", "th": "ตรง" }
+    ],
+    "story": "ปักต้นไม้ลงดินให้ตั้งตรง = ปลูก",
+    "lookalike": { "char": "値", "th": "ราคา · ค่า" },
+    "image": "/images/kanji/690d.webp"
+  },
+  {
+    "term": "狙",
+    "rank": 71,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "犭", "th": "สัตว์ (หมาป่า)" },
+      { "char": "且", "th": "กองหินซ้อน" }
+    ],
+    "story": "หมาป่าซ่อนหลังกองหินคอยเล็งเหยื่อ = เล็ง",
+    "lookalike": null,
+    "image": "/images/kanji/72d9.webp"
+  },
+  {
+    "term": "固",
+    "rank": 72,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "囗", "th": "กรอบล้อม" },
+      { "char": "古", "th": "เก่า" }
+    ],
+    "story": "ของเก่าถูกล้อมกรอบไว้แน่นหนา = แข็ง / แน่น",
+    "lookalike": { "char": "個", "th": "แต่ละชิ้น" },
+    "image": "/images/kanji/56fa.webp"
+  },
+  {
+    "term": "則",
+    "rank": 73,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "貝", "th": "เปลือกหอย / ภาชนะ" },
+      { "char": "刂", "th": "มีด" }
+    ],
+    "story": "สลักกฎลงบนภาชนะด้วยมีด = กฎ",
+    "lookalike": { "char": "測", "th": "วัด" },
+    "image": "/images/kanji/5247.webp"
+  },
+  {
+    "term": "略",
+    "rank": 74,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "田", "th": "นา" },
+      { "char": "各", "th": "แต่ละ" }
+    ],
+    "story": "เดินดูนาแต่ละแปลงแบบย่อๆ = ย่อ / กลยุทธ์",
+    "lookalike": null,
+    "image": "/images/kanji/7565.webp"
+  },
+  {
+    "term": "庁",
+    "rank": 75,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "广", "th": "หลังคาอาคาร" },
+      { "char": "丁", "th": "ตะปู / เมือง" }
+    ],
+    "story": "อาคารใหญ่ตั้งมั่นเหมือนตอกตะปู = หน่วยงานราชการ",
+    "lookalike": null,
+    "image": "/images/kanji/5e81.webp"
+  },
+  {
+    "term": "層",
+    "rank": 76,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "尸", "th": "หลังคา" },
+      { "char": "曽", "th": "ซ้อนกัน (หม้อนึ่งซ้อนชั้น)" }
+    ],
+    "story": "ใต้หลังคามีหม้อนึ่งซ้อนกันหลายชั้น = ชั้น",
+    "lookalike": null,
+    "image": "/images/kanji/5c64.webp"
+  },
+  {
+    "term": "裏",
+    "rank": 77,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "衣", "th": "เสื้อผ้า (แยกบนกับล่าง)" },
+      { "char": "里", "th": "หมู่บ้าน / ซับใน" }
+    ],
+    "story": "ซับในซ่อนอยู่กลางตัวเสื้อ = ด้านใน / ด้านหลัง",
+    "lookalike": null,
+    "image": "/images/kanji/88cf.webp"
+  },
+  {
+    "term": "績",
+    "rank": 78,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "糸", "th": "ด้าย" },
+      { "char": "責", "th": "ความรับผิดชอบ" }
+    ],
+    "story": "ปั่นด้ายสะสมทุกวันอย่างรับผิดชอบ = ผลงาน",
+    "lookalike": { "char": "積", "th": "สะสม" },
+    "image": "/images/kanji/7e3e.webp"
+  },
+  {
+    "term": "貨",
+    "rank": 79,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "化", "th": "เปลี่ยนแปลง" },
+      { "char": "貝", "th": "เปลือกหอย / เงิน" }
+    ],
+    "story": "ของที่เปลี่ยนเป็นเงินได้ = สินค้า / เงินตรา",
+    "lookalike": { "char": "貸", "th": "ให้ยืม" },
+    "image": "/images/kanji/8ca8.webp"
+  },
+  {
+    "term": "池",
+    "rank": 80,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "也", "th": "ส่วนให้เสียง (คล้ายงูขด)" }
+    ],
+    "story": "น้ำขังเป็นแอ่งคดเคี้ยวเหมือนงูขด = สระน้ำ",
+    "lookalike": { "char": "地", "th": "พื้นดิน" },
+    "image": "/images/kanji/6c60.webp"
+  },
+  {
+    "term": "庫",
+    "rank": 81,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "广", "th": "หลังคาอาคาร" },
+      { "char": "車", "th": "รถ" }
+    ],
+    "story": "อาคารมีหลังคาไว้เก็บรถ = คลังเก็บ",
+    "lookalike": null,
+    "image": "/images/kanji/5eab.webp"
+  },
+  {
+    "term": "布",
+    "rank": 82,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "ナ", "th": "มือ" },
+      { "char": "巾", "th": "ผ้า" }
+    ],
+    "story": "มือคลี่ผืนผ้าที่ห้อยลงมา = ผ้า / แผ่ออก",
+    "lookalike": { "char": "希", "th": "หวัง" },
+    "image": "/images/kanji/5e03.webp"
+  },
+  {
+    "term": "籍",
+    "rank": 83,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "竹", "th": "ไม้ไผ่" },
+      { "char": "耒", "th": "คันไถ" },
+      { "char": "昔", "th": "สมัยก่อน" }
+    ],
+    "story": "บันทึกชื่อชาวนาบนไม้ไผ่ตั้งแต่สมัยก่อน = ทะเบียน",
+    "lookalike": null,
+    "image": "/images/kanji/7c4d.webp"
+  },
+  {
+    "term": "複",
+    "rank": 84,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "衤", "th": "เสื้อผ้า" },
+      { "char": "复", "th": "ซ้ำ / กลับมาอีก" }
+    ],
+    "story": "สวมเสื้อซ้อนกันหลายชั้น = ซ้อน / หลายส่วน",
+    "lookalike": { "char": "復", "th": "กลับคืน" },
+    "image": "/images/kanji/8907.webp"
+  },
+  {
+    "term": "仲",
+    "rank": 85,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "亻", "th": "คน" },
+      { "char": "中", "th": "ตรงกลาง" }
+    ],
+    "story": "คนที่อยู่ตรงกลางเชื่อมทุกคนไว้ = ความสัมพันธ์ / เพื่อน",
+    "lookalike": { "char": "伸", "th": "ยืด" },
+    "image": "/images/kanji/4ef2.webp"
+  },
+  {
+    "term": "巻",
+    "rank": 86,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "ソ", "th": "สองมือ (เขียนเป็นสองขีดเล็กข้างบน แบบตัว ソ)" },
+      { "char": "夫", "th": "คนกางแขนจับเสื่อ" },
+      { "char": "己", "th": "เสื่อที่ขดตัว" }
+    ],
+    "story": "สองมือม้วนเสื่อจนขดเป็นวง = ม้วน / เล่ม",
+    "lookalike": { "char": "券", "th": "ตั๋ว · บัตร" },
+    "image": "/images/kanji/5dfb.webp"
+  },
+  {
+    "term": "包",
+    "rank": 87,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "勹", "th": "แขนที่โอบห่อ" },
+      { "char": "巳", "th": "รูปทารกขดตัว" }
+    ],
+    "story": "แขนโอบห่อหุ้มทารกที่ขดตัวอยู่ข้างใน = ห่อ",
+    "lookalike": null,
+    "image": "/images/kanji/5305.webp"
+  },
+  {
+    "term": "薄",
+    "rank": 88,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "艹", "th": "ใบหญ้า" },
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "尃", "th": "แผ่ออก" }
+    ],
+    "story": "น้ำแผ่เป็นฟิล์มบางๆ บนใบหญ้า = บาง / จาง",
+    "lookalike": { "char": "簿", "th": "สมุดบัญชี" },
+    "image": "/images/kanji/8584.webp"
+  },
+  {
+    "term": "純",
+    "rank": 89,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "糸", "th": "ด้าย" },
+      { "char": "屯", "th": "หน่ออ่อนแทงพื้นดิน" }
+    ],
+    "story": "ด้ายใหม่ไม่ย้อมสี ใสซื่อเหมือนหน่ออ่อน = บริสุทธิ์",
+    "lookalike": { "char": "鈍", "th": "ทื่อ" },
+    "image": "/images/kanji/7d14.webp"
+  },
+  {
+    "term": "敬",
+    "rank": 90,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "艹", "th": "ใบหญ้า (เครื่องประดับศีรษะ)" },
+      { "char": "句", "th": "ถ้อยคำ" },
+      { "char": "攵", "th": "มือถือไม้ / การกระทำ" }
+    ],
+    "story": "ก้มหัวพูดถ้อยคำสุภาพและลงมือทำ = เคารพ",
+    "lookalike": { "char": "警", "th": "เตือน" },
+    "image": "/images/kanji/656c.webp"
+  },
+  {
+    "term": "漁",
+    "rank": 91,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "魚", "th": "ปลา" }
+    ],
+    "story": "ดักปลาขึ้นมาจากน้ำ = จับปลา / ประมง",
+    "lookalike": { "char": "魚", "th": "ปลา" },
+    "image": "/images/kanji/6f01.webp"
+  },
+  {
+    "term": "祭",
+    "rank": 92,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "又", "th": "มือ (ถือชิ้นเนื้อไว้ทางซ้ายบน)" },
+      { "char": "示", "th": "แท่นบูชา" }
+    ],
+    "story": "มือวางเนื้อลงบนแท่นบูชา = พิธีบูชา / เทศกาล",
+    "lookalike": { "char": "際", "th": "ขอบ · ระหว่าง" },
+    "image": "/images/kanji/796d.webp"
+  },
+  {
+    "term": "浴",
+    "rank": 93,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "谷", "th": "หุบเขา" }
+    ],
+    "story": "อาบน้ำในลำธารกลางหุบเขา = อาบ",
+    "lookalike": { "char": "欲", "th": "ต้องการ" },
+    "image": "/images/kanji/6d74.webp"
+  },
+  {
+    "term": "童",
+    "rank": 94,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "立", "th": "ยืน" },
+      { "char": "里", "th": "หมู่บ้าน" }
+    ],
+    "story": "เด็กยืนเล่นอยู่กลางหมู่บ้าน = เด็ก",
+    "lookalike": { "char": "章", "th": "บท" },
+    "image": "/images/kanji/7ae5.webp"
+  },
+  {
+    "term": "塩",
+    "rank": 95,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "土", "th": "ดิน" },
+      { "char": "口", "th": "ปาก" },
+      { "char": "皿", "th": "จาน" }
+    ],
+    "story": "ตักดินเค็มใส่จาน แตะปากชิมดู = เกลือ",
+    "lookalike": null,
+    "image": "/images/kanji/5869.webp"
+  },
+  {
+    "term": "床",
+    "rank": 96,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "广", "th": "หลังคา" },
+      { "char": "木", "th": "ไม้" }
+    ],
+    "story": "แผ่นไม้ปูใต้หลังคาบ้าน = พื้น / เตียง",
+    "lookalike": null,
+    "image": "/images/kanji/5e8a.webp"
+  },
+  {
+    "term": "液",
+    "rank": 97,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "夜", "th": "กลางคืน" }
+    ],
+    "story": "น้ำค้างหยดลงมาตอนกลางคืน = ของเหลว",
+    "lookalike": { "char": "夜", "th": "กลางคืน" },
+    "image": "/images/kanji/6db2.webp"
+  },
+  {
+    "term": "衣",
+    "rank": 98,
+    "vocabCount": 2,
+    "parts": [{ "char": "衣", "th": "รูปเสื้อคลุมมีปกไขว้" }],
+    "story": "เสื้อคลุมมีปกไขว้และชายเสื้อบาน = เสื้อผ้า",
+    "lookalike": null,
+    "image": "/images/kanji/8863.webp"
+  },
+  {
+    "term": "掃",
+    "rank": 99,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "扌", "th": "มือ" },
+      { "char": "帚", "th": "ไม้กวาด" }
+    ],
+    "story": "มือจับไม้กวาดกวาดพื้น = กวาด / ทำความสะอาด",
+    "lookalike": { "char": "帰", "th": "กลับ" },
+    "image": "/images/kanji/6383.webp"
+  },
+  {
+    "term": "凍",
+    "rank": 100,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "冫", "th": "น้ำแข็ง" },
+      { "char": "東", "th": "ทิศตะวันออก" }
+    ],
+    "story": "น้ำแข็งเกาะต้นไม้ก่อนแดดเช้าทางตะวันออกขึ้น = แช่แข็ง",
+    "lookalike": null,
+    "image": "/images/kanji/51cd.webp"
+  },
+  {
+    "term": "恋",
+    "rank": 101,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "亦", "th": "เช่นกัน" },
+      { "char": "心", "th": "หัวใจ" }
+    ],
+    "story": "หัวใจใต้ตัวคนก็คิดถึงเธอเช่นกัน = ความรักแบบคู่รัก",
+    "lookalike": { "char": "変", "th": "เปลี่ยน · แปลก" },
+    "image": "/images/kanji/604b.webp"
+  },
+  {
+    "term": "紅",
+    "rank": 102,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "糸", "th": "ด้าย" },
+      { "char": "工", "th": "ช่าง" }
+    ],
+    "story": "ช่างย้อมด้ายจนเป็นสีแดงเข้ม = สีแดงเข้ม",
+    "lookalike": null,
+    "image": "/images/kanji/7d05.webp"
+  },
+  {
+    "term": "腰",
+    "rank": 103,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "月", "th": "ร่างกาย (เนื้อ)" },
+      { "char": "要", "th": "สำคัญ" }
+    ],
+    "story": "ส่วนสำคัญที่สุดของร่างกาย = เอว",
+    "lookalike": { "char": "要", "th": "สำคัญ" },
+    "image": "/images/kanji/8170.webp"
+  },
+  {
+    "term": "湯",
+    "rank": 104,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "日", "th": "ดวงอาทิตย์" },
+      { "char": "勿", "th": "แสงแผ่ลงมา" }
+    ],
+    "story": "แดดแผดเผาลงมาจนน้ำร้อน = น้ำร้อน",
+    "lookalike": { "char": "陽", "th": "แสงแดด" },
+    "image": "/images/kanji/6e6f.webp"
+  },
+  {
+    "term": "鉱",
+    "rank": 105,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "金", "th": "โลหะ" },
+      { "char": "広", "th": "กว้าง" }
+    ],
+    "story": "โลหะที่ขุดได้จากพื้นที่กว้างใหญ่ = แร่",
+    "lookalike": null,
+    "image": "/images/kanji/9271.webp"
+  },
+  {
+    "term": "缶",
+    "rank": 106,
+    "vocabCount": 2,
+    "parts": [{ "char": "缶", "th": "รูปไหดินมีฝา" }],
+    "story": "ไหดินเผามีฝาปิดอยู่ด้านบน = กระป๋อง",
+    "lookalike": null,
+    "image": "/images/kanji/7f36.webp"
+  },
+  {
+    "term": "耕",
+    "rank": 107,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "耒", "th": "คันไถ" },
+      { "char": "井", "th": "แปลงนารูปตาราง" }
+    ],
+    "story": "ใช้คันไถไถนาเป็นช่องตาราง = ไถพรวน",
+    "lookalike": null,
+    "image": "/images/kanji/8015.webp"
+  },
+  {
+    "term": "瓦",
+    "rank": 108,
+    "vocabCount": 2,
+    "parts": [{ "char": "瓦", "th": "รูปกระเบื้องดินเผาโค้งซ้อนกัน" }],
+    "story": "กระเบื้องดินเผาโค้งซ้อนกันบนหลังคา = กระเบื้อง",
+    "lookalike": null,
+    "image": "/images/kanji/74e6.webp"
+  },
+  {
+    "term": "挟",
+    "rank": 109,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "扌", "th": "มือ" },
+      { "char": "夹", "th": "คนกางแขนหนีบของ" }
+    ],
+    "story": "มือกับแขนหนีบของไว้ตรงกลาง = หนีบ",
+    "lookalike": { "char": "狭", "th": "แคบ" },
+    "image": "/images/kanji/631f.webp"
+  },
+  {
+    "term": "拭",
+    "rank": 110,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "扌", "th": "มือ" },
+      { "char": "式", "th": "พิธี" }
+    ],
+    "story": "มือเช็ดโต๊ะให้สะอาดก่อนเริ่มพิธี = เช็ด",
+    "lookalike": { "char": "試", "th": "ทดลอง · สอบ" },
+    "image": "/images/kanji/62ed.webp"
+  },
+  {
+    "term": "塞",
+    "rank": 111,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "宀", "th": "หลังคา" },
+      { "char": "土", "th": "ดิน" }
+    ],
+    "story": "เอาดินอุดช่องใต้หลังคาจนแน่น = อุด / ปิดกั้น",
+    "lookalike": { "char": "寒", "th": "หนาว" },
+    "image": "/images/kanji/585e.webp"
+  },
+  {
+    "term": "潰",
+    "rank": 112,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "氵", "th": "น้ำ" },
+      { "char": "貴", "th": "มีค่า" }
+    ],
+    "story": "น้ำท่วมจนของมีค่าพังยุบลง = บด / ยุบ",
+    "lookalike": { "char": "漬", "th": "ดอง" },
+    "image": "/images/kanji/6f70.webp"
+  },
+  {
+    "term": "羨",
+    "rank": 113,
+    "vocabCount": 2,
+    "parts": [
+      { "char": "羊", "th": "แกะ" },
+      { "char": "冫", "th": "น้ำลายหยด" },
+      { "char": "欠", "th": "อ้าปาก" }
+    ],
+    "story": "มองแกะย่างแล้วอ้าปากน้ำลายไหล = อิจฉา",
+    "lookalike": null,
+    "image": "/images/kanji/7fa8.webp"
+  }
+]

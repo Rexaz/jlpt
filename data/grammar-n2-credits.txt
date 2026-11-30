@@ -1,0 +1,21 @@
+N2 Dojo — OpenJLPT N2 grammar study set
+
+All 123 N2 grammar entries from OpenJLPT snapshot
+0d1d3410bec90bd4098a7c72de820543cb4f707c
+https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/data/json/grammar/n2.json
+https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/NOTICE.md
+
+The patterns, readings and one Japanese example per entry are from OpenJLPT.
+Thai explanations and translations and the quiz are adaptations by N2 Dojo.
+Distributed under Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The JLPT does not publish an official list for current levels. This set is
+complete for the referenced OpenJLPT N2 grammar dataset, not an official list.
+
+Supplementary entries (grammar-n2-extra.json)
+
+Five extra patterns (〜といったら, 〜につけ, 〜を契機に, 〜せいだ / 〜せいで,
+〜上は) are not part of OpenJLPT. They were chosen by comparing Thai N2
+grammar study books with the OpenJLPT set. The Thai explanations, Japanese
+example sentences and translations were written for N2 Dojo.
