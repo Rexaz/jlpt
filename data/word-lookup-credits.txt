@@ -1,0 +1,18 @@
+N2 Dojo — word lookup for the tap-a-word popup
+
+Built by scripts/word-lookup/build.mjs from:
+- the N2 Dojo vocabulary deck (OpenJLPT N2 snapshot 0d1d3410bec90bd4098a7c72de820543cb4f707c)
+  https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/NOTICE.md
+- OpenJLPT N5–N3 vocabulary (same snapshot): English meanings and parts of speech
+- example words and Thai meanings written for the N2 Dojo kanji cards
+
+Upstream sources
+Jonathan Waller's JLPT Resources (level assignments) https://www.tanos.co.uk/jlpt/
+JMdict and KANJIDIC2, Electronic Dictionary Research and Development Group
+https://www.edrdg.org/jmdict/j_jmdict.html
+https://www.edrdg.org/edrdg/licence.html
+
+Thai meanings are written by N2 Dojo. English meanings come from JMdict and are
+marked as English in the popup. This adapted dataset is distributed under
+Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
