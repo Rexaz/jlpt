@@ -1,11 +1,11 @@
 # JLPT
 
 หน้าเริ่มต้นสำหรับอ่านหนังสือ เตรียมสอบ N2 และทำงานต่อกับแอป N2 Dojo  
-อัปเดต 29 พฤศจิกายน 2026 (เวลาญี่ปุ่น)
+อัปเดต 20 ธันวาคม 2026 (เวลาญี่ปุ่น)
 
-[เปิด N2 Dojo (แอปเรียน)](https://rexaz.github.io/jlpt/) · [เปิด N2 Hub (เอกสารและงาน)](https://rexaz.github.io/jlpt/hub/) · [เว็บเดิมบน Sites](https://n2-dojo-th.mr-rexaz.chatgpt.site/)
+[เปิด N2 Dojo (แอปเรียน)](https://rexaz.github.io/jlpt/) · [เปิด N2 Hub (เอกสารและงาน)](https://rexaz.github.io/jlpt/hub/) · [เว็บบน Sites](https://n2-dojo-th.rexazman.chatgpt.site/)
 
-เผยแพร่ล่าสุด Sites เวอร์ชัน **12** วันที่ **30 พฤศจิกายน 2026 เวลา 16:32 น.** (เวลาญี่ปุ่น) จากคอมมิต `8054889`
+เผยแพร่รุ่น 88 จาก `07bf112` บน GitHub Pages และ Sites เวอร์ชัน **14** วันที่ 20 ธันวาคม 2026
 
 | ต้องการ | เปิดไฟล์ |
 | --- | --- |
@@ -23,7 +23,7 @@
 
 repo [Rexaz/jlpt](https://github.com/Rexaz/jlpt) สาขา `main` เผยแพร่ที่ https://rexaz.github.io/jlpt/ (GitHub Pages ฟรี)
 
-- **ราก `/jlpt/` คือแอป N2 Dojo** (ไฟล์นิ่งที่สร้างจากซอร์สใน `/Users/rexaz/Documents/ChatGPT/Rexaz/jlpt-n2-dojo`) ล็อกอินด้วยอีเมลและรหัสผ่านของ Supabase ความคืบหน้าเก็บในตาราง `dojo_state` ซิงก์ทุกเครื่อง หรือเลือกใช้โดยไม่ล็อกอินก็ได้ (เก็บในเบราว์เซอร์)
+- **ราก `/jlpt/` คือแอป N2 Dojo** (ไฟล์นิ่งที่สร้างจากซอร์สใน `/Users/rexaz/Documents/ChatGPT/Rexaz/jlpt-n2-dojo`) ล็อกอินด้วยอีเมลและรหัสผ่านของ Supabase ความคืบหน้าเก็บในตาราง `dojo_state` ซิงก์ทุกเครื่อง ต้องเข้าสู่ระบบก่อนเข้าเรียน
 - **`/jlpt/hub/` คือ N2 Hub** อ่านไฟล์ `.md` ในโฟลเดอร์นี้ ติดตามงาน หนังสือ บันทึกการเรียน ใช้บัญชี Supabase เดียวกัน (ตาราง `hub_state`)
 - ไฟล์ของ Dojo ที่รากเป็นผลจาก build ห้ามแก้มือ: `index.html`, `assets/`, `data/`, `images/`, `audio/`, `fonts/`, `icons/`, `manifest.webmanifest` ฯลฯ
 
