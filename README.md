@@ -5,7 +5,7 @@
 
 [เปิด N2 Dojo (แอปเรียน)](https://rexaz.github.io/jlpt/) · [เปิด N2 Hub (เอกสารและงาน)](https://rexaz.github.io/jlpt/hub/) · [เว็บบน Sites](https://n2-dojo-th.rexazman.chatgpt.site/)
 
-เผยแพร่รุ่น 89 จาก `c677d85` บน GitHub Pages และ Sites เวอร์ชัน **15** วันที่ 21 ธันวาคม 2026
+เผยแพร่รุ่น 90 จาก `7c1082d` บน GitHub Pages และ Sites เวอร์ชัน **16** วันที่ 21 ธันวาคม 2026
 
 | ต้องการ | เปิดไฟล์ |
 | --- | --- |
